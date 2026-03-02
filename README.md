@@ -38,12 +38,3 @@ h1 align="center">Hi 👋 I'm Kevin Andrés Escorcia Salgado</h1>
 - Strengthen backend development skills  
 - Grow as a software engineer  
 
----
-
-## 📫 Connect With Me
-
-<p>
-  <a href="#">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
